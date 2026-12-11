@@ -1,0 +1,40 @@
+{
+  "name": "secure-json-cache",
+  "version": "1.0.1",
+  "description": "Browser JSON cache with AES-GCM encryption, IndexedDB storage, and TTL",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cache",
+    "indexeddb",
+    "encryption",
+    "aes-gcm",
+    "frontend",
+    "ttl",
+    "web-crypto",
+    "json"
+  ],
+  "author": "Haxnaat <hasnat.adil.1994@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haxnaat/secure-json-cache.git"
+  },
+  "homepage": "https://github.com/Haxnaat/secure-json-cache#readme",
+  "bugs": {
+    "url": "https://github.com/Haxnaat/secure-json-cache/issues"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
